@@ -7,8 +7,6 @@ A lightweight, zero-dependency Windows desktop utility for checking calibration 
 - **Calibration folder:** `C:\Intelect\INSITE\CalibrationWorkspace\intelect` (editable in the app via **Browse…**)
 - **Backup folder:** `C:\Intelect\INSITE\CalibrationWorkspace\cal.backup` (each update creates a timestamped subfolder; keeps the last 5 backups by default)
 
-> **Note:** Fixed the default path spelling to standard `INSITE` (previously typed `INISTE`). If your installation uses a custom path, update it once in the app (settings are saved automatically to `%APPDATA%\INCALUpdater\config.json`).
-
 ## Features
 
 1. **Check for Updates** — Reads your local calibration folder (including read-only `esdninfo.dat` Julian date lookup and install history), automatically discovers the latest published release directly from Cummins' public CDN (`https://insite.cummins.com/INCAL/...` — no login or browser check required!), and compares it against the bimonthly INCAL cycle (Feb, Apr, Jun, Aug, Oct, Dec; 7-month validity window).
